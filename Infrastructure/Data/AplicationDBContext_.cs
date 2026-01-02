@@ -1,6 +1,6 @@
-namespace Infrastructure.Data;
+namespace Infrastructure;
 
-public class AplicationDBContext
+public class ApplicationDBContext
 {
    
     public readonly string connString = "Host=localhost;Port=5432;Database=adonet;Username=postgres;Password=1234";

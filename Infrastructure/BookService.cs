@@ -2,7 +2,7 @@
 using System.Security.Cryptography.X509Certificates;
 using Domain.Models;
 namespace Infrastructure.Services;
-public class BookService : AplicationDB_context
+public class BookService(ApplicationDBContext context)
 {
     public void AddBook(Book book)
     {

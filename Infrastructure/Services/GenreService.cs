@@ -2,7 +2,7 @@
 using System.Security.Cryptography.X509Certificates;
 using Domain.Models;
 namespace Infrastructure.Services;
-public class GenreService(AplicationDB_context)
+public class GenreService(ApplicationDBContext context)
 {
     public void AddGenre(Genre genre)
     {

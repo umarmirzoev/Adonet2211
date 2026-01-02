@@ -1,7 +1,9 @@
 using System.Security.Cryptography.X509Certificates;
-using Domain.Models;
-namespace Infrastructure.Services;
-public class AuthorService(AplicationDB_context) : IAuthorService 
+using Domain;
+using npgsql;
+using dapper;
+namespace Infrastructure;
+public class AuthorService(ApplicationDBContext context) 
 {
     public void AddAuthor(Author author)
     {
